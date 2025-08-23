@@ -250,7 +250,7 @@ export default function Footer({ mode, onLinkClick }: FooterProps) {
                 ? 'text-white/80'
                 : 'text-gray-400'
             }`}>
-              © 2025 ColorCraft Pro. All rights reserved.
+              © 2025 ColorFlow Studio. All rights reserved.
             </div>
           </div>
         </div>
