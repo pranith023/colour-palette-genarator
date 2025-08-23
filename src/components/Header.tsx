@@ -111,7 +111,7 @@ export default function Header({ currentMode, onModeChange }: HeaderProps) {
               {currentMode === 'professional' && <Shield className="w-10 h-10 md:w-12 md:h-12 text-indigo-400" />}
               
               <h1 className={`text-5xl lg:text-7xl font-black ${getTitleStyles()} transition-all duration-1000 tracking-tight`}>
-                ColorCraft Pro
+                ColorFlow Studio
             </h1>
             </div>
             
